@@ -14,6 +14,11 @@
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=ChandanAY-24&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=ChandanAY-24&theme=tokyonight&no-frame=true&no-bg=true&column=4" alt="ChandanAY-24 GitHub Trophies" />
+  </a>
+</p>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
